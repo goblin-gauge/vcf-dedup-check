@@ -1,0 +1,9 @@
+# goblin-gauge/vcf-dedup-check
+.obsidian/workspace.json
+.DS_Store
+.cache/
+.direnv/
+build/
+*.swp
+coverage/
+Thumbs.db
