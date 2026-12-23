@@ -1,0 +1,1 @@
+Streams contact rows from CSV input, detects duplicate entries up to a max-lines cap, and reports collisions on stderr with a non-zero exit code.
